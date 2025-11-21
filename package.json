@@ -1,0 +1,50 @@
+{
+  "name": "@peaseernest/videoplayer",
+  "version": "1.0.0",
+  "description": "A unified video player library with HLS streaming support, built on video.js and hls.js",
+  "main": "dist/videoplayer.js",
+  "module": "dist/videoplayer.esm.js",
+  "unpkg": "dist/videoplayer.min.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "video",
+    "player",
+    "hls",
+    "streaming",
+    "video.js",
+    "hls.js",
+    "html5"
+  ],
+  "author": "Pease Ernest",
+  "license": "MIT",
+  "dependencies": {
+    "ernest-logger": "^2.0.4",
+    "hls.js": "^1.5.0",
+    "video.js": "^8.10.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.7",
+    "@rollup/plugin-node-resolve": "^15.2.3",
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup": "^4.9.6",
+    "rollup-plugin-postcss": "^4.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/peaseernest/videoplayer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ernest12287/-peaseernest-videoplayer.git/issues"
+  },
+  "homepage": "https://github.com/Ernest12287/-peaseernest-videoplayer.git#readme"
+}
